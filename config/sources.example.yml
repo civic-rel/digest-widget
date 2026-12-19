@@ -1,0 +1,15 @@
+# Copy to sources.yml (gitignored) and edit.
+
+niche: "US policy and gov-tech: federal IT, defense technology, procurement, AI policy."
+
+email:            # newsletters you already receive; matched by sender address
+  - { name: "Example Daily", from: "news@example.com" }
+  # LinkedIn newsletters share one sender, so match by display name instead:
+  - { name: "Example Org (LinkedIn)", from: "newsletters-noreply@linkedin.com", display_name: "Example Org via LinkedIn" }
+
+public:           # public pages the task checks daily
+  - { name: "Example Agency Press", url: "https://example.gov/news" }
+
+lookback_hours: 24
+top_n: 3          # shown in the widget; the full digest keeps more (max_items)
+max_items: 12

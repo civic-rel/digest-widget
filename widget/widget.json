@@ -1,0 +1,43 @@
+{"skill": "070e2f67.ec8c74f4", 
+ "harness": "1.1",
+ "name": "Morning Digest",
+ "prompt": "A custom Home Screen newsfeed: each morning at 5:30am a scheduled Claude task reads my policy and gov-tech newsletters in Gmail plus a few public pages and the widget shows the top 3 headlines with their source, editorial look, tapping a headline opens the article.",
+ "look": {
+  "level": 3,
+  "style": "Front page",
+  "idea": "Today's top policy and gov-tech headlines at a glance",
+  "hero": "Lead headline in serif",
+  "palette": "warm paper, near-black ink, deep red sources",
+  "type": "default with serif headlines",
+  "archetype": "headline"
+ },
+ "hosts": [
+  "www.whitehouse.gov",
+  "www.war.gov",
+  "www.politico.com",
+  "www.govexec.com",
+  "www.nextgov.com",
+  "www.axios.com",
+  "www.brookings.edu",
+  "www.csis.org"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "each morning at 5:30am",
+   "cron": "CRON_TZ=America/New_York 9 5 * * *",
+   "when": "every morning at about 5:30",
+   "reads": [
+    "Gmail"
+   ],
+   "most": {
+    "stories": 12
+   }
+  }
+ ]
+}
