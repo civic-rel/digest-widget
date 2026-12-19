@@ -1,6 +1,6 @@
 # digest-widget
 
-A custom morning newsfeed for your iPhone Home Screen, built with Claude.
+A custom morning newsfeed for your iOS Home Screen, built with Claude.
 Every morning a scheduled Claude task reads the newsletters you already get plus a few public pages,
 picks the top stories for **your niche**, and a Home Screen widget shows them.
 
